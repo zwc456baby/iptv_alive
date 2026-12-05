@@ -34,6 +34,5 @@ CCTV-8K 超高清,https://tv.cry33.com/ys4k.php?id=8k
 凤凰资讯,http://play-flive.ifeng.com/live/06OLEEWQKN4.m3u8
 CCTV,#genre#
 卫视,#genre#
-山西卫视,http://liveflash.sxrtv.com/live/sxwshd.m3u8?sub_m3u8=true&edge_slice=true
 精品,#genre#
-[session-80488895] Repository or file not found
+[session-af49c8b5] Repository or file not found
